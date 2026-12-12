@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CAIS — Collaborative Academic Information System</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">CAIS</span>
+        <span class="brand-text">Academic Portal</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi Utama">
+        <a href="index.html" class="nav-link active">Beranda</a>
+        <a href="pages/login.html" class="nav-link">Login</a>
+        <a href="pages/dashboard.html" class="nav-link">Dashboard</a>
+        <a href="pages/mahasiswa.html" class="nav-link">Data Mahasiswa</a>
+      </nav>
+      <div class="nav-user" id="navUserBadge"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <span class="pill">UTS Praktikum Collaborative Computing</span>
+        <h1>Collaborative Academic Information System (CAIS)</h1>
+        <p class="hero-subtitle">
+          Sistem informasi akademik sederhana untuk mengelola ringkasan perkuliahan,
+          autentikasi pengguna, dan data mahasiswa secara terintegrasi.
+        </p>
+        <div class="hero-actions">
+          <a href="pages/dashboard.html" class="btn btn-primary">Buka Dashboard</a>
+          <a href="pages/login.html" class="btn btn-outline">Masuk ke Sistem</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Modul Utama Aplikasi</h2>
+          <p>Dikembangkan secara paralel menggunakan Git branching dan integrasi terstruktur.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card feature-card">
+            <div class="feature-icon">01</div>
+            <h3>Halaman Login</h3>
+            <p>
+              Form autentikasi sederhana dengan validasi input sisi klien dan penyimpanan sesi
+              pengguna untuk mengakses dashboard akademik.
+            </p>
+            <a href="pages/login.html" class="card-link">Buka Halaman Login &rarr;</a>
+          </article>
+
+          <article class="card feature-card">
+            <div class="feature-icon">02</div>
+            <h3>Dashboard Akademik</h3>
+            <p>
+              Menampilkan ringkasan statistik akademik, total mahasiswa terdaftar, rata-rata IPK,
+              jadwal kuliah, serta pengumuman terbaru.
+            </p>
+            <a href="pages/dashboard.html" class="card-link">Lihat Dashboard &rarr;</a>
+          </article>
+
+          <article class="card feature-card">
+            <div class="feature-icon">03</div>
+            <h3>Modul Data Mahasiswa</h3>
+            <p>
+              Pengelolaan daftar mahasiswa dalam bentuk tabel interaktif lengkap dengan pencarian,
+              filter status, dan penambahan data baru.
+            </p>
+            <a href="pages/mahasiswa.html" class="card-link">Kelola Data Mahasiswa &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="info-banner">
+          <div>
+            <h3>Alur Pengembangan Kolaboratif</h3>
+            <p>
+              Setiap modul dikembangkan pada branch terpisah (<code>feature-login</code>,
+              <code>feature-dashboard</code>, <code>feature-mahasiswa</code>), ditinjau melalui
+              Pull Request, lalu diintegrasikan ke branch <code>main</code>.
+            </p>
+          </div>
+          <a href="pages/mahasiswa.html" class="btn btn-primary">Lihat Data Contoh</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 CAIS — Collaborative Academic Information System.</p>
+      <p class="muted">UTS Praktikum Collaborative Computing</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
