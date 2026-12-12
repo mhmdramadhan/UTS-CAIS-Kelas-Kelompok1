@@ -95,7 +95,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (btnResetData) {
     btnResetData.addEventListener("click", () => {
+      const confirmed = confirm(
+        "Apakah Anda yakin ingin mereset data mahasiswa ke data default?"
+      );
+      if (!confirmed) return;
+
       localStorage.removeItem("cais_students_v1");
+      searchInput.value = "";
+      statusFilter.value = "ALL";
       renderTable();
     });
   }
