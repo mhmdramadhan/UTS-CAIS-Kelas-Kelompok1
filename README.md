@@ -19,11 +19,11 @@
 
 ## Anggota Kelompok, Peran & Kontribusi
 
-| No | Nama Mahasiswa | NIM / NPM | Peran | Pembagian Modul & Kontribusi |
-| :-: | :--- | :--- | :--- | :--- |
-| 1 | M. Ramadhan | `11523011` | Lead Developer & Integrator | Inisialisasi repo & struktur folder, Beranda, `feature-login`, `feature-dashboard`, `feature-mahasiswa`, merge & simulasi conflict, dokumentasi |
-| 2 | Rayhan Yudhistira Adam | `11523023` | Project Manager & Reviewer 1 | Pembuatan & pengelolaan workspace Trello (daftar tugas, PIC, status), Code Review Pull Request |
-| 3 | Donni Setiawan | `11523028` | QA & Reviewer 2 | Pengujian alur aplikasi & navigasi, Code Review & Approval Pull Request |
+| No | Nama Mahasiswa | NIM / NPM | Peran | Pembagian Modul & Kontribusi | Tautan Commit / Kontribusi |
+| :-: | :--- | :--- | :--- | :--- | :--- |
+| 1 | M. Ramadhan | `11523011` | Lead Developer & Integrator | Inisialisasi repo & struktur folder, Beranda, `feature-login`, `feature-dashboard`, `feature-mahasiswa`, merge & simulasi conflict, dokumentasi | [`526342d`](https://github.com/mhmdramadhan/UTS-CAIS-Kelas-Kelompok1/commit/526342d396d49b8a88ed0cb1f70d7805cb3a8cbc), [`6b5d52f`](https://github.com/mhmdramadhan/UTS-CAIS-Kelas-Kelompok1/commit/6b5d52f5b3fe2fa1d1becb9d1b6d984667a9613c), [PR #1](https://github.com/mhmdramadhan/UTS-CAIS-Kelas-Kelompok1/pull/1) |
+| 2 | Rayhan Yudhistira Adam | `11523023` | Project Manager & Reviewer 1 | Pembuatan & pengelolaan workspace Trello (daftar tugas, PIC, status), Code Review & Approval Pull Request | [`cf2d8d1`](https://github.com/mhmdramadhan/UTS-CAIS-Kelas-Kelompok1/commit/cf2d8d15319b5903a514360c991343cfc2c42d8b), [PR #1](https://github.com/mhmdramadhan/UTS-CAIS-Kelas-Kelompok1/pull/1), [Trello](https://trello.com/b/0EMDqQ8Q/uts-cais-sic-kelompok-1) |
+| 3 | Donni Setiawan | `11523028` | QA & Reviewer 2 | Pengujian alur aplikasi & navigasi, Code Review & Approval Pull Request, verifikasi kontribusi | [`1184007`](https://github.com/mhmdramadhan/UTS-CAIS-Kelas-Kelompok1/commit/1184007ea6a68deb126688f0fd7ddc80d1312cc7), [PR #1](https://github.com/mhmdramadhan/UTS-CAIS-Kelas-Kelompok1/pull/1) |
 
 ---
 
