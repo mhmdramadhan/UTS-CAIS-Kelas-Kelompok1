@@ -1,20 +1,100 @@
 # Collaborative Academic Information System (CAIS)
 
-Proyek UTS Praktikum Collaborative Computing — Aplikasi informasi akademik sederhana berbasis HTML, CSS, dan JavaScript.
+> **UTS Praktikum Collaborative Computing — TA 2026/2027**  
+> Dosen Pengampu: Hartanto SN, S.Kom., M.Kom
 
-## Status Proyek
-Versi 1.0: Seluruh modul (beranda, login, dashboard, dan data mahasiswa) telah terintegrasi ke branch main dan siap didemonstrasikan.
+## Deskripsi Aplikasi
+**Collaborative Academic Information System (CAIS)** adalah prototype aplikasi web informasi akademik sederhana yang dikembangkan secara kolaboratif menggunakan **HTML, CSS, dan JavaScript murni** (tanpa framework). Aplikasi ini menyediakan halaman beranda, autentikasi login sederhana, dashboard ringkasan akademik, serta modul pengelolaan data mahasiswa.
 
-## Daftar Anggota & Pembagian Modul
-- **[Nama Anggota 1]** (`[NIM]`) — Repository, Beranda, Login, Dashboard, Data Mahasiswa, Integrasi & Dokumentasi
-- **[Nama Anggota 2]** (`[NIM]`) — Workspace Trello, Review & Kolaborasi
+---
+
+## Fitur Utama
+1. **Beranda (`index.html`)** — Menampilkan judul sistem, deskripsi singkat, ringkasan modul, dan navigasi terintegrasi ke seluruh halaman.
+2. **Halaman Login (`pages/login.html`)** — Form login sederhana (NIM/Username, kata sandi, pilihan peran) dengan validasi input sisi klien, tombol isi akun demo, dan penyimpanan sesi menggunakan `localStorage`.
+3. **Dashboard Akademik (`pages/dashboard.html`)** — Menampilkan sapaan pengguna aktif, statistik akademik dinamis (total mahasiswa, jumlah mahasiswa aktif, rata-rata IPK, mata kuliah aktif, semester aktif), jadwal perkuliahan, dan pengumuman akademik.
+4. **Modul Data Mahasiswa (`pages/mahasiswa.html`)** — Menampilkan tabel data mahasiswa (5 data contoh awal), fitur pencarian berdasarkan NIM/Nama/Prodi, filter status (`Aktif`/`Cuti`), serta form tambah dan hapus data mahasiswa yang langsung tersinkronisasi dengan Dashboard.
+
+---
+
+## Anggota Kelompok, Peran & Kontribusi
+
+> *Catatan: Lengkapi placeholder `[...]` di bawah dengan data asli kelompok Anda sebelum pengumpulan final.*
+
+| No | Nama Mahasiswa | NIM / NPM | Peran | Pembagian Modul & Kontribusi |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | `[Nama Anda]` | `[NIM Anda]` | Lead Developer & Integrator | Inisialisasi repo & struktur folder, Beranda, `feature-login`, `feature-dashboard`, `feature-mahasiswa`, merge & simulasi conflict, dokumentasi |
+| 2 | `[Nama Teman]` | `[NIM Teman]` | Project Manager & Reviewer | Pembuatan & pengelolaan workspace Trello (daftar tugas, PIC, status), Code Review & Approval Pull Request |
+
+---
+
+## Manajemen Proyek & Aturan Komunikasi
+
+- **Workspace Trello**: `[Tempel URL Board Trello di sini]`
+- **Daftar Tugas Utama di Trello**:
+  1. Struktur Halaman & Beranda (`To Do` → `In Progress` → `Done`)
+  2. Halaman Login (`To Do` → `In Progress` → `Done`)
+  3. Dashboard Akademik (`To Do` → `In Progress` → `Done`)
+  4. Modul Data Mahasiswa (`To Do` → `In Progress` → `Done`)
+- **Aturan Komunikasi & Kolaborasi Tim**:
+  1. Setiap anggota mengerjakan fitur pada branch masing-masing (`feature-login`, `feature-dashboard`, `feature-mahasiswa`) dan tidak melakukan perubahan langsung pada file modul anggota lain tanpa koordinasi.
+  2. Perubahan status pekerjaan selalu diperbarui pada board Trello (`To Do`, `In Progress`, `Done`).
+  3. Integrasi ke branch `main` dilakukan melalui Pull Request dengan minimal 2 komentar review dan persetujuan (approval) dari anggota lain.
+  4. Pesan commit menggunakan format deskriptif (`init:`, `feat:`, `fix:`, `merge:`, `docs:`).
+
+---
 
 ## Struktur Folder
-- `css/` — File stylesheet terpisah
-- `js/` — File JavaScript terpisah
-- `pages/` — Halaman modul fitur (`login.html`, `dashboard.html`, `mahasiswa.html`)
-- `docs/` — Dokumentasi pendukung (merge conflict, jawaban uraian, screenshot)
 
-## Cara Menjalankan Proyek
-1. Clone repository ini.
-2. Buka `index.html` langsung di browser atau gunakan ekstensi **Live Server** di Visual Studio Code.
+```text
+UTS-CAIS-Kelas-NamaKelompok/
+├── index.html                  # Halaman Beranda & navigasi utama
+├── README.md                   # Dokumentasi proyek final
+├── .gitignore                  # Daftar file yang diabaikan Git
+├── css/
+│   ├── style.css               # Stylesheet global (variabel, layout, navbar, footer)
+│   ├── login.css               # Stylesheet khusus halaman login
+│   ├── dashboard.css           # Stylesheet khusus halaman dashboard
+│   └── mahasiswa.css           # Stylesheet khusus tabel & form data mahasiswa
+├── js/
+│   ├── main.js                 # Utilitas global (data mahasiswa default, sesi user, navbar)
+│   ├── login.js                # Validasi form login & simulasi autentikasi
+│   ├── dashboard.js            # Render statistik akademik, jadwal, dan pengumuman
+│   └── mahasiswa.js            # Render tabel mahasiswa, pencarian, filter, tambah & hapus
+├── pages/
+│   ├── login.html              # Halaman Form Login
+│   ├── dashboard.html          # Halaman Dashboard Akademik
+│   └── mahasiswa.html          # Halaman Data Mahasiswa
+└── docs/
+    ├── merge-conflict.md       # Bukti & penjelasan simulasi penyelesaian merge conflict
+    ├── jawaban-uraian.md       # Jawaban 5 pertanyaan uraian (Bagian G)
+    └── screenshots/            # Folder penyimpanan screenshot bukti pengumpulan
+```
+
+---
+
+## Langkah Menjalankan Prototype
+
+### Opsi 1 — Membuka Langsung di Browser
+1. Clone repository ini:
+   ```bash
+   git clone <URL-REPOSITORY-GITHUB>
+   cd UTS-CAIS-Kelas-NamaKelompok
+   ```
+2. Klik dua kali file `index.html` atau buka melalui browser (Chrome/Firefox/Edge).
+
+### Opsi 2 — Menggunakan Visual Studio Code (Live Server)
+1. Buka folder proyek di **Visual Studio Code**.
+2. Pasang ekstensi **Live Server**.
+3. Klik kanan pada `index.html` → pilih **Open with Live Server**.
+
+### Opsi 3 — Menggunakan Python HTTP Server (Terminal)
+```bash
+python3 -m http.server 8000
+```
+Lalu buka `http://localhost:8000` di browser.
+
+---
+
+## Dokumentasi Pendukung
+- Bukti & Penjelasan Merge Conflict: [`docs/merge-conflict.md`](docs/merge-conflict.md)
+- Jawaban Pertanyaan Uraian (Bagian G): [`docs/jawaban-uraian.md`](docs/jawaban-uraian.md)
