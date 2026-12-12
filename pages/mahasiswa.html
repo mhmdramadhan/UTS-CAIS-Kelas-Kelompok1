@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Mahasiswa — CAIS</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/mahasiswa.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="../index.html" class="brand">
+        <span class="brand-badge">CAIS</span>
+        <span class="brand-text">Academic Portal</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi Utama">
+        <a href="../index.html" class="nav-link">Beranda</a>
+        <a href="login.html" class="nav-link">Login</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="mahasiswa.html" class="nav-link active">Data Mahasiswa</a>
+      </nav>
+      <div class="nav-user" id="navUserBadge"></div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="page-header">
+        <div>
+          <h1>Modul Data Mahasiswa</h1>
+          <p class="muted">Daftar mahasiswa terdaftar beserta pencarian, filter status, dan penambahan data.</p>
+        </div>
+        <span class="badge badge-success" id="studentCountBadge">0 Data</span>
+      </div>
+
+      <section class="card toolbar-card">
+        <div class="toolbar">
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="Cari berdasarkan NIM, Nama, atau Prodi..."
+            aria-label="Cari mahasiswa"
+          />
+          <select id="statusFilter" aria-label="Filter status mahasiswa">
+            <option value="ALL">Semua Status</option>
+            <option value="Aktif">Aktif</option>
+            <option value="Cuti">Cuti</option>
+          </select>
+        </div>
+
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>No</th>
+                <th>NIM</th>
+                <th>Nama Mahasiswa</th>
+                <th>Program Studi</th>
+                <th>Semester</th>
+                <th>IPK</th>
+                <th>Status</th>
+                <th>Aksi</th>
+              </tr>
+            </thead>
+            <tbody id="mahasiswaTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card add-form-card">
+        <h2>Tambah Data Mahasiswa</h2>
+        <p class="muted" style="margin-bottom: 1rem;">Data baru akan tersimpan pada browser dan langsung memperbarui ringkasan di Dashboard.</p>
+
+        <form id="addStudentForm" class="form-grid">
+          <div class="field">
+            <label for="inputNim">NIM</label>
+            <input type="text" id="inputNim" placeholder="Contoh: 230101006" required />
+          </div>
+          <div class="field">
+            <label for="inputNama">Nama Lengkap</label>
+            <input type="text" id="inputNama" placeholder="Nama mahasiswa" required />
+          </div>
+          <div class="field">
+            <label for="inputProdi">Program Studi</label>
+            <select id="inputProdi" required>
+              <option value="Teknik Informatika">Teknik Informatika</option>
+              <option value="Sistem Informasi">Sistem Informasi</option>
+              <option value="Ilmu Komputer">Ilmu Komputer</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="inputSemester">Semester</label>
+            <input type="number" id="inputSemester" min="1" max="14" value="3" required />
+          </div>
+          <div class="field">
+            <label for="inputIpk">IPK</label>
+            <input type="number" id="inputIpk" min="0" max="4" step="0.01" value="3.50" required />
+          </div>
+          <div class="field">
+            <label for="inputStatus">Status</label>
+            <select id="inputStatus" required>
+              <option value="Aktif">Aktif</option>
+              <option value="Cuti">Cuti</option>
+            </select>
+          </div>
+          <div class="field field-action">
+            <button type="submit" class="btn btn-primary">Simpan Data</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 CAIS — Collaborative Academic Information System.</p>
+      <p class="muted">Modul Data Mahasiswa</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/mahasiswa.js"></script>
+</body>
+</html>
