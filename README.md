@@ -18,11 +18,11 @@
 
 ## Anggota Kelompok, Peran & Kontribusi
 
-> *Catatan: Lengkapi placeholder `[...]` di bawah dengan data asli kelompok Anda sebelum pengumpulan final.*
+> *Catatan: Pastikan tautan board Trello di bawah sudah diisi dengan URL workspace kelompok.*
 
 | No | Nama Mahasiswa | NIM / NPM | Peran | Pembagian Modul & Kontribusi |
 | :-: | :--- | :--- | :--- | :--- |
-| 1 | `[Nama Anda]` | `[NIM Anda]` | Lead Developer & Integrator | Inisialisasi repo & struktur folder, Beranda, `feature-login`, `feature-dashboard`, `feature-mahasiswa`, merge & simulasi conflict, dokumentasi |
+| 1 | M. Ramadhan | `11523011` | Lead Developer & Integrator | Inisialisasi repo & struktur folder, Beranda, `feature-login`, `feature-dashboard`, `feature-mahasiswa`, merge & simulasi conflict, dokumentasi |
 | 2 | Rayhan Yudhistira Adam | `11523023` | Project Manager & Reviewer 1 | Pembuatan & pengelolaan workspace Trello (daftar tugas, PIC, status), Code Review Pull Request |
 | 3 | Donni Setiawan | `11523028` | QA & Reviewer 2 | Pengujian alur aplikasi & navigasi, Code Review & Approval Pull Request |
 
