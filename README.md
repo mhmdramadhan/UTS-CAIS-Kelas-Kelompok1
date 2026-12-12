@@ -23,7 +23,8 @@
 | No | Nama Mahasiswa | NIM / NPM | Peran | Pembagian Modul & Kontribusi |
 | :-: | :--- | :--- | :--- | :--- |
 | 1 | `[Nama Anda]` | `[NIM Anda]` | Lead Developer & Integrator | Inisialisasi repo & struktur folder, Beranda, `feature-login`, `feature-dashboard`, `feature-mahasiswa`, merge & simulasi conflict, dokumentasi |
-| 2 | `[Nama Teman]` | `[NIM Teman]` | Project Manager & Reviewer | Pembuatan & pengelolaan workspace Trello (daftar tugas, PIC, status), Code Review & Approval Pull Request |
+| 2 | Rayhan Yudhistira Adam | `11523023` | Project Manager & Reviewer 1 | Pembuatan & pengelolaan workspace Trello (daftar tugas, PIC, status), Code Review Pull Request |
+| 3 | Donni Setiawan | `11523028` | QA & Reviewer 2 | Pengujian alur aplikasi & navigasi, Code Review & Approval Pull Request |
 
 ---
 
@@ -46,7 +47,7 @@
 ## Struktur Folder
 
 ```text
-UTS-CAIS-Kelas-NamaKelompok/
+UTS-CAIS-Kelas-Kelompok1/
 ├── index.html                  # Halaman Beranda & navigasi utama
 ├── README.md                   # Dokumentasi proyek final
 ├── .gitignore                  # Daftar file yang diabaikan Git
@@ -77,8 +78,8 @@ UTS-CAIS-Kelas-NamaKelompok/
 ### Opsi 1 — Membuka Langsung di Browser
 1. Clone repository ini:
    ```bash
-   git clone <URL-REPOSITORY-GITHUB>
-   cd UTS-CAIS-Kelas-NamaKelompok
+   git clone https://github.com/mhmdramadhan/UTS-CAIS-Kelas-Kelompok1.git
+   cd UTS-CAIS-Kelas-Kelompok1
    ```
 2. Klik dua kali file `index.html` atau buka melalui browser (Chrome/Firefox/Edge).
 
