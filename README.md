@@ -2,7 +2,8 @@
 
 > **UTS Praktikum Collaborative Computing — TA 2026/2027**  
 > **Kelas:** SI_C | **Kelompok:** 1  
-> **Dosen Pengampu:** Hartanto SN, S.Kom., M.Kom
+> **Dosen Pengampu:** Hartanto SN, S.Kom., M.Kom  
+> **Dokumentasi (Google Drive):** [Buka Folder Dokumentasi UTS](https://drive.google.com/drive/folders/11P0pbeApfDUq-z_2xMZ--g5-S6ZyQKeq)
 
 ## Deskripsi Aplikasi
 **Collaborative Academic Information System (CAIS)** adalah prototype aplikasi web informasi akademik sederhana yang dikembangkan secara kolaboratif menggunakan **HTML, CSS, dan JavaScript murni** (tanpa framework). Aplikasi ini menyediakan halaman beranda, autentikasi login sederhana, dashboard ringkasan akademik, serta modul pengelolaan data mahasiswa.
@@ -101,6 +102,7 @@ Lalu buka `http://localhost:8000` di browser.
 ---
 
 ## Dokumentasi Pendukung
+- Dokumentasi Proyek (Google Drive): [Folder Google Drive](https://drive.google.com/drive/folders/11P0pbeApfDUq-z_2xMZ--g5-S6ZyQKeq)
 - Pull Request, Code Review & Approval: [Pull Request #1](https://github.com/mhmdramadhan/UTS-CAIS-Kelas-Kelompok1/pull/1)
 - Bukti & Penjelasan Merge Conflict: [`docs/merge-conflict.md`](docs/merge-conflict.md)
 - Folder Bukti Gambar Pengumpulan (Bagian F): [`docs/bukti-gambar/`](docs/bukti-gambar/README.md)
