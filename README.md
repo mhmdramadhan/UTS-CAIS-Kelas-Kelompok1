@@ -101,5 +101,6 @@ Lalu buka `http://localhost:8000` di browser.
 ---
 
 ## Dokumentasi Pendukung
+- Pull Request, Code Review & Approval: [Pull Request #1](https://github.com/mhmdramadhan/UTS-CAIS-Kelas-Kelompok1/pull/1)
 - Bukti & Penjelasan Merge Conflict: [`docs/merge-conflict.md`](docs/merge-conflict.md)
 - Folder Bukti Gambar Pengumpulan (Bagian F): [`docs/bukti-gambar/`](docs/bukti-gambar/README.md)
