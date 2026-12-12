@@ -3,7 +3,7 @@
 Proyek UTS Praktikum Collaborative Computing — Aplikasi informasi akademik sederhana berbasis HTML, CSS, dan JavaScript.
 
 ## Status Proyek
-Versi awal: Inisialisasi repository dan struktur folder proyek.
+Versi 1.0-B: Seluruh modul (beranda, login, dashboard, dan data mahasiswa) telah terintegrasi.
 
 ## Daftar Anggota & Pembagian Modul
 - **[Nama Anggota 1]** (`[NIM]`) — Repository, Beranda, Login, Dashboard, Data Mahasiswa, Integrasi & Dokumentasi
