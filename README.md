@@ -1,7 +1,8 @@
 # Collaborative Academic Information System (CAIS)
 
 > **UTS Praktikum Collaborative Computing — TA 2026/2027**  
-> Dosen Pengampu: Hartanto SN, S.Kom., M.Kom
+> **Kelas:** SI_C | **Kelompok:** 1  
+> **Dosen Pengampu:** Hartanto SN, S.Kom., M.Kom
 
 ## Deskripsi Aplikasi
 **Collaborative Academic Information System (CAIS)** adalah prototype aplikasi web informasi akademik sederhana yang dikembangkan secara kolaboratif menggunakan **HTML, CSS, dan JavaScript murni** (tanpa framework). Aplikasi ini menyediakan halaman beranda, autentikasi login sederhana, dashboard ringkasan akademik, serta modul pengelolaan data mahasiswa.
@@ -18,8 +19,6 @@
 
 ## Anggota Kelompok, Peran & Kontribusi
 
-> *Catatan: Pastikan tautan board Trello di bawah sudah diisi dengan URL workspace kelompok.*
-
 | No | Nama Mahasiswa | NIM / NPM | Peran | Pembagian Modul & Kontribusi |
 | :-: | :--- | :--- | :--- | :--- |
 | 1 | M. Ramadhan | `11523011` | Lead Developer & Integrator | Inisialisasi repo & struktur folder, Beranda, `feature-login`, `feature-dashboard`, `feature-mahasiswa`, merge & simulasi conflict, dokumentasi |
@@ -30,7 +29,7 @@
 
 ## Manajemen Proyek & Aturan Komunikasi
 
-- **Workspace Trello**: `[Tempel URL Board Trello di sini]`
+- **Workspace Trello**: [UTS-CAIS-SI_C-Kelompok 1](https://trello.com/b/0EMDqQ8Q/uts-cais-sic-kelompok-1)
 - **Daftar Tugas Utama di Trello**:
   1. Struktur Halaman & Beranda (`To Do` → `In Progress` → `Done`)
   2. Halaman Login (`To Do` → `In Progress` → `Done`)
@@ -67,8 +66,13 @@ UTS-CAIS-Kelas-Kelompok1/
 │   └── mahasiswa.html          # Halaman Data Mahasiswa
 └── docs/
     ├── merge-conflict.md       # Bukti & penjelasan simulasi penyelesaian merge conflict
-    ├── jawaban-uraian.md       # Jawaban 5 pertanyaan uraian (Bagian G)
-    └── screenshots/            # Folder penyimpanan screenshot bukti pengumpulan
+    └── bukti-gambar/           # Folder bukti gambar pengumpulan (Bagian F)
+        ├── README.md           # Checklist & panduan penamaan bukti gambar
+        ├── 01-trello-workspace/
+        ├── 02-pull-request-review/
+        ├── 03-merge-conflict/
+        ├── 04-tampilan-web/
+        └── 05-kontribusi-commit/
 ```
 
 ---
@@ -98,4 +102,4 @@ Lalu buka `http://localhost:8000` di browser.
 
 ## Dokumentasi Pendukung
 - Bukti & Penjelasan Merge Conflict: [`docs/merge-conflict.md`](docs/merge-conflict.md)
-- Jawaban Pertanyaan Uraian (Bagian G): [`docs/jawaban-uraian.md`](docs/jawaban-uraian.md)
+- Folder Bukti Gambar Pengumpulan (Bagian F): [`docs/bukti-gambar/`](docs/bukti-gambar/README.md)
