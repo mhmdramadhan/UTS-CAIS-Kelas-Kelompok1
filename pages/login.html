@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login — CAIS</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/login.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="../index.html" class="brand">
+        <span class="brand-badge">CAIS</span>
+        <span class="brand-text">Academic Portal</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi Utama">
+        <a href="../index.html" class="nav-link">Beranda</a>
+        <a href="login.html" class="nav-link active">Login</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="mahasiswa.html" class="nav-link">Data Mahasiswa</a>
+      </nav>
+      <div class="nav-user" id="navUserBadge"></div>
+    </div>
+  </header>
+
+  <main class="login-wrapper">
+    <div class="container">
+      <div class="login-card card">
+        <div class="login-header">
+          <span class="brand-badge">CAIS</span>
+          <h1>Masuk ke Akun Akademik</h1>
+          <p class="muted">Masukkan NIM atau username serta kata sandi Anda untuk melanjutkan.</p>
+        </div>
+
+        <div id="loginAlert" class="alert" role="alert" hidden></div>
+
+        <form id="loginForm" novalidate>
+          <div class="form-group">
+            <label for="username">NIM / Username</label>
+            <input
+              type="text"
+              id="username"
+              name="username"
+              placeholder="Contoh: 230101001 atau admin"
+              autocomplete="username"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="password">Kata Sandi</label>
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="Minimal 4 karakter"
+              autocomplete="current-password"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="role">Masuk Sebagai</label>
+            <select id="role" name="role">
+              <option value="Mahasiswa">Mahasiswa</option>
+              <option value="Dosen">Dosen</option>
+              <option value="Admin Akademik">Admin Akademik</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Masuk</button>
+        </form>
+
+        <div class="login-hint">
+          <p><strong>Akun Demo:</strong> Masukkan NIM/username apa saja dan kata sandi minimal 4 karakter, atau klik tombol isi otomatis di bawah.</p>
+          <button type="button" id="btnFillDemo" class="btn btn-sm btn-outline">Isi Akun Demo</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 CAIS — Collaborative Academic Information System.</p>
+      <p class="muted">Modul Autentikasi Pengguna</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/login.js"></script>
+</body>
+</html>
