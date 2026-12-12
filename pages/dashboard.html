@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Akademik — CAIS</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/dashboard.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="../index.html" class="brand">
+        <span class="brand-badge">CAIS</span>
+        <span class="brand-text">Academic Portal</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi Utama">
+        <a href="../index.html" class="nav-link">Beranda</a>
+        <a href="login.html" class="nav-link">Login</a>
+        <a href="dashboard.html" class="nav-link active">Dashboard</a>
+        <a href="mahasiswa.html" class="nav-link">Data Mahasiswa</a>
+      </nav>
+      <div class="nav-user" id="navUserBadge"></div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="page-header">
+        <div>
+          <h1 id="dashboardGreeting">Dashboard Informasi Akademik</h1>
+          <p class="muted" id="dashboardSubtext">Ringkasan data akademik Semester Ganjil TA 2026/2027.</p>
+        </div>
+        <a href="mahasiswa.html" class="btn btn-primary">Kelola Data Mahasiswa</a>
+      </div>
+
+      <section class="stats-grid" aria-label="Ringkasan Statistik Akademik">
+        <article class="card stat-card">
+          <span class="stat-label">Total Mahasiswa</span>
+          <strong class="stat-value" id="statTotalMahasiswa">0</strong>
+          <span class="stat-note" id="statAktifNote">0 mahasiswa aktif</span>
+        </article>
+
+        <article class="card stat-card">
+          <span class="stat-label">Rata-rata IPK</span>
+          <strong class="stat-value" id="statAvgIpk">0.00</strong>
+          <span class="stat-note">Skala 4.00</span>
+        </article>
+
+        <article class="card stat-card">
+          <span class="stat-label">Mata Kuliah Aktif</span>
+          <strong class="stat-value">18</strong>
+          <span class="stat-note">3 Program Studi</span>
+        </article>
+
+        <article class="card stat-card">
+          <span class="stat-label">Semester Aktif</span>
+          <strong class="stat-value">Ganjil</strong>
+          <span class="stat-note">TA 2026/2027</span>
+        </article>
+      </section>
+
+      <section class="dashboard-grid">
+        <article class="card">
+          <div class="card-head">
+            <h2>Jadwal Perkuliahan Minggu Ini</h2>
+            <span class="badge badge-success">Berjalan</span>
+          </div>
+          <ul class="schedule-list" id="scheduleList"></ul>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <h2>Pengumuman Akademik</h2>
+            <span class="badge badge-warning">Terbaru</span>
+          </div>
+          <ul class="announcement-list" id="announcementList"></ul>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 CAIS — Collaborative Academic Information System.</p>
+      <p class="muted">Modul Dashboard Akademik</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/dashboard.js"></script>
+</body>
+</html>
