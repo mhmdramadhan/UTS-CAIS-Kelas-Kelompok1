@@ -4,6 +4,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const statusFilter = document.getElementById("statusFilter");
   const countBadge = document.getElementById("studentCountBadge");
   const addForm = document.getElementById("addStudentForm");
+  const btnResetData = document.getElementById("btnResetData");
 
   function renderTable() {
     const keyword = searchInput.value.trim().toLowerCase();
@@ -91,6 +92,13 @@ document.addEventListener("DOMContentLoaded", () => {
     addForm.reset();
     renderTable();
   });
+
+  if (btnResetData) {
+    btnResetData.addEventListener("click", () => {
+      localStorage.removeItem("cais_students_v1");
+      renderTable();
+    });
+  }
 
   searchInput.addEventListener("input", renderTable);
   statusFilter.addEventListener("change", renderTable);
